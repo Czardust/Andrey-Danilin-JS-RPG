@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RPG Арена — Андрей Данилин</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header-inner">
+        <div>
+          <h1>⚔️ RPG Арена: Королевская битва</h1>
+          <p class="subtitle">Итоговое задание по JavaScript · Андрей Данилин</p>
+        </div>
+        <div class="controls">
+          <button id="btn-step" class="btn btn-secondary">Следующий раунд</button>
+          <button id="btn-auto" class="btn btn-primary">Автобой</button>
+          <button id="btn-reset" class="btn btn-ghost">Сбросить</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container layout">
+      <section class="panel arena-panel">
+        <div class="panel-header">
+          <h2>Поле боя (позиции 0–15)</h2>
+          <span id="round-badge" class="badge">Раунд: 0</span>
+        </div>
+        <div id="arena-track" class="arena-track"></div>
+        <div id="winner-banner" class="winner-banner hidden"></div>
+
+        <h2 class="section-title">Участники</h2>
+        <div id="fighters-grid" class="fighters-grid"></div>
+      </section>
+
+      <aside class="panel log-panel">
+        <div class="panel-header">
+          <h2>Журнал боя</h2>
+          <span id="alive-badge" class="badge">Живых: 6</span>
+        </div>
+        <ul id="battle-log" class="battle-log"></ul>
+      </aside>
+    </main>
+
+    <script type="module" src="src/ui.js"></script>
+  </body>
+</html>

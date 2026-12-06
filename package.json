@@ -1,0 +1,12 @@
+{
+  "name": "andrey-danilin-js-rpg",
+  "version": "1.0.0",
+  "description": "Итоговое домашнее задание по JavaScript: RPG-персонажи и поединки",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/rpg.test.js",
+    "start": "node src/cli.js"
+  },
+  "author": "Андрей Данилин",
+  "license": "MIT"
+}
